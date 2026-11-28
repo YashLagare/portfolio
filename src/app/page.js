@@ -3,6 +3,7 @@ import {
   Certificates,
   Contact,
   Experience,
+  Footer,
   Hero,
   Navbar,
   Tech,
@@ -26,6 +27,7 @@ export default function Home() {
           <Works />
           <Certificates />
           <Contact />
+          <Footer />
         </div>
         <StarsCanvas />
       </div>
