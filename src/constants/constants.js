@@ -25,6 +25,7 @@ import {
   quickbite,
   REACT_JS,
   reactjs,
+  RepoLens,
   tailwind,
   Twitter,
   typescript,
@@ -286,6 +287,66 @@ const projects = [
     source_code_link: "https://github.com/YashLagare/Docsy",
 
     live_link: "https://docsy-smoky.vercel.app/",
+  },
+
+  {
+    slug: "repolens",
+
+    tagline:
+      "AI-powered codebase analysis platform with AST parsing, automated code health reports, and RAG-based repository Q&A.",
+
+    quickFacts: {
+      Category: "AI Developer Tool",
+      Duration: "1 month",
+      Role: "Full Stack Developer",
+      Status: "Production Ready",
+    },
+
+    name: "RepoLens",
+
+    description:
+      "RepoLens is an AI-powered codebase analysis platform that helps developers understand unfamiliar repositories, identify potential issues, and explore code through intelligent, context-aware conversations. It supports GitHub repository imports and ZIP uploads, using Tree-sitter AST parsing to understand code structure and generate meaningful code chunks. The platform combines static code analysis with AI-powered reviews across architecture, security, performance, code quality, and testing. Its RAG-based chat retrieves relevant code from PostgreSQL with pgvector and provides answers grounded in repository context, including file paths and line references. It also features an interactive Code Explorer, AI-generated file summaries, secure authentication, encrypted GitHub tokens, and Stripe subscription management. Built with Next.js 16, React 19, TypeScript, PostgreSQL, Prisma, pgvector, and OpenRouter, RepoLens demonstrates practical applications of AI, retrieval-augmented generation, and modern full-stack SaaS architecture.",
+
+    features: [
+      "Import GitHub repositories or upload ZIP archives for automated codebase analysis.",
+      "AST-based code parsing and structural chunking powered by Tree-sitter.",
+      "Automatic framework detection for popular JavaScript and TypeScript frameworks.",
+      "AI-powered code health reports covering architecture, security, performance, code quality, and testing.",
+      "Combined static analysis and LLM-powered code reviews.",
+      "Health scoring system with severity-based issue classification: Critical, High, Medium, and Low.",
+      "RAG-based repository Q&A using vector similarity search with PostgreSQL and pgvector.",
+      "Context-aware AI chat with source references, file paths, and line numbers.",
+      "Interactive Code Explorer with file navigation and syntax-highlighted code.",
+      "AI-generated file summaries, key function explanations, and dependency insights.",
+      "Cloud-first embeddings with a local fallback option.",
+      "Secure authentication using Google OAuth, GitHub OAuth, and email/password.",
+      "Encrypted GitHub access tokens using AES-256-GCM.",
+      "Stripe Checkout, customer portal, subscription management, and usage-based quota enforcement.",
+      "Staged analysis pipeline with progress tracking and recovery support.",
+      "Responsive dashboard built with Tailwind CSS and shadcn/ui.",
+    ],
+
+    tags: [
+      { name: "Next.js 16", color: "blue-text-gradient" },
+      { name: "React 19", color: "green-text-gradient" },
+      { name: "TypeScript", color: "blue-text-gradient" },
+      { name: "PostgreSQL", color: "green-text-gradient" },
+      { name: "Prisma ORM", color: "blue-text-gradient" },
+      { name: "pgvector", color: "orange-text-gradient" },
+      { name: "RAG", color: "pink-text-gradient" },
+      { name: "OpenRouter", color: "green-text-gradient" },
+      { name: "Vercel AI SDK", color: "blue-text-gradient" },
+      { name: "Tree-sitter", color: "orange-text-gradient" },
+      { name: "Auth.js", color: "pink-text-gradient" },
+      { name: "Stripe", color: "green-text-gradient" },
+      { name: "Tailwind CSS", color: "blue-text-gradient" },
+    ],
+
+    image: RepoLens,
+
+    source_code_link: "https://github.com/YashLagare/RepoLens-",
+
+    live_link: "https://repo-lens-umber-seven.vercel.app/",
   },
 
   {

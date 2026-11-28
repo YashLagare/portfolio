@@ -42,6 +42,7 @@ import InvoicePilot from "./InvoicePilot.png";
 import PixelForge from "./PixelForge.png";
 import quickbite from "./quickbite.png";
 import REACT_JS from "./REACT_JS.png";
+import RepoLens from "./RepoLens.png";
 import postgre from "./tech/postgre.png";
 
 export {
@@ -64,7 +65,7 @@ export {
   nodejs,
   PixelForge, postgre, quickbite,
   REACT_JS, reactjs,
-  redux, sql, tailwind,
+  redux, RepoLens, sql, tailwind,
   threejs,
   Twitter,
   typescript,
