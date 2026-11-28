@@ -12,6 +12,7 @@ import ProjectCard from "./ProjectCard";
 const featuredProjects = [
   "FlowForge",
   "Docsy",
+  "RepoLens",
   "InvoicePilot",
   "Connectify",
   "QuickBite",
